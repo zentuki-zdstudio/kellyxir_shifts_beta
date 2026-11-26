@@ -1,0 +1,7 @@
+project_id = "kellyxir"
+
+[auth]
+enable_signup = false
+
+[functions.manage-employees]
+verify_jwt = false
